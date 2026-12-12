@@ -133,7 +133,7 @@ body.gate-lock > #modeSw{visibility:visible!important}
 #modeSw button{all:unset;cursor:pointer;padding:6px 11px;border-radius:999px;color:#cfe0ff;white-space:nowrap}
 #modeSw button:focus-visible{outline:2px solid #FFD36B}
 #modeSw button[aria-pressed="true"]{background:#FFD36B;color:#13254A}
-body:has(.sim-main.sim-pfs) #modeSw{display:none}
+body:not(.gate-lock) #modeSw{display:none!important}
 #modeToast{position:fixed;left:50%;top:44px;transform:translateX(-50%);z-index:2147483001;max-width:min(92vw,420px);padding:10px 14px;border-radius:12px;background:#13254A;color:#fff;font:600 13px/1.4 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);text-align:center}
 @media print{#modeSw,#modeToast{display:none!important}}
 html.m-hp,html.m-hp body{overflow-x:hidden;max-width:100vw}
